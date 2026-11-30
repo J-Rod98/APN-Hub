@@ -355,5 +355,20 @@
     "authorizationMode": "source_policy",
     "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
     "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
+  },
+  {
+    "id": "convenience-is-a-killer-rev-benjamin-rodriguez-november-29-2026-880b80",
+    "kind": "sermon",
+    "title": "Convenience Is a Killer | Rev. Benjamin Rodriguez | November 29, 2026",
+    "description": "Explore the original sermon from First Pentecostal Church North Little Rock. Follow the source link for the creator’s recording and complete details.",
+    "sourceUrl": "https://www.youtube.com/watch?v=AlTZ1CpddJQ",
+    "creator": "First Pentecostal Church North Little Rock",
+    "sourcePublishedAt": "2026-11-30T03:25:05.000Z",
+    "embedAllowed": true,
+    "publishedAt": "2026-11-30T11:05:39.321Z",
+    "approvalHash": "ca31bc6e4d9b1a6b2aa397c44352789db5455f32c33febed10dbddd14b5542de",
+    "authorizationMode": "source_policy",
+    "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
+    "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
   }
 ]
