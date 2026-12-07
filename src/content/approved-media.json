@@ -400,5 +400,20 @@
     "authorizationMode": "source_policy",
     "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
     "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
+  },
+  {
+    "id": "worship-service-december-6-2026-b34225",
+    "kind": "sermon",
+    "title": "Worship Service | December 6, 2026",
+    "description": "Explore the original sermon from First Pentecostal Church North Little Rock. Follow the source link for the creator’s recording and complete details.",
+    "sourceUrl": "https://www.youtube.com/watch?v=lVKdlxGi36E",
+    "creator": "First Pentecostal Church North Little Rock",
+    "sourcePublishedAt": "2026-12-07T00:58:06.000Z",
+    "embedAllowed": true,
+    "publishedAt": "2026-12-07T02:05:34.696Z",
+    "approvalHash": "f9116fad2ffb4577034458e2fcefb07bcf09a4069a523bbd37663a9d6eaadf3c",
+    "authorizationMode": "source_policy",
+    "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
+    "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
   }
 ]
