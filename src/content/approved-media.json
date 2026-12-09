@@ -415,5 +415,20 @@
     "authorizationMode": "source_policy",
     "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
     "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
+  },
+  {
+    "id": "fpcnlr-midweek-b3799e",
+    "kind": "sermon",
+    "title": "FPCNLR - Midweek",
+    "description": "Explore the original sermon from First Pentecostal Church North Little Rock. Follow the source link for the creator’s recording and complete details.",
+    "sourceUrl": "https://www.youtube.com/watch?v=AAr1ja3nsP8",
+    "creator": "First Pentecostal Church North Little Rock",
+    "sourcePublishedAt": "2026-12-09T00:55:02.000Z",
+    "embedAllowed": true,
+    "publishedAt": "2026-12-09T01:05:40.927Z",
+    "approvalHash": "cb08708729719a0ba7284b53a01dad1f2fc4e5703fec65add2e9e50e8d2df2e3",
+    "authorizationMode": "source_policy",
+    "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
+    "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
   }
 ]
