@@ -475,5 +475,20 @@
     "authorizationMode": "source_policy",
     "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
     "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
+  },
+  {
+    "id": "first-pentecostal-church-of-jesus-christ-sunday-pm-cb584a",
+    "kind": "sermon",
+    "title": "First Pentecostal Church of Jesus Christ - Sunday PM",
+    "description": "Explore the original sermon from First Pentecostal Church North Little Rock. Follow the source link for the creator’s recording and complete details.",
+    "sourceUrl": "https://www.youtube.com/watch?v=50o3hla3g4g",
+    "creator": "First Pentecostal Church North Little Rock",
+    "sourcePublishedAt": "2026-12-14T00:58:02.000Z",
+    "embedAllowed": true,
+    "publishedAt": "2026-12-14T01:05:35.891Z",
+    "approvalHash": "f50540183304117b192dfcd6b53e814017dedee451f4d6249827f70a79363e5c",
+    "authorizationMode": "source_policy",
+    "sourcePolicyId": "rule-62a22fc030ce5d1a48d3",
+    "sourcePolicyHash": "cca0d8672cc8aa2ad74ecbd69502a54b2e33f8c6bb46e810e44568ec3d2e8c6f"
   }
 ]
